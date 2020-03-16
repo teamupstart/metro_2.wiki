@@ -1,1 +1,1 @@
-Hi From Bughunter ( takeover )
+Welcome to the homepage!
